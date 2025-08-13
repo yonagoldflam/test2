@@ -1,0 +1,25 @@
+# קבצי מערכת של PyCharm
+.idea/
+
+# קבצי מערכת של Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# קבצי סביבות וירטואליות
+venv/
+.env/
+.venv/
+
+# קבצי לוג
+*.log
+
+# קבצי פלט/תיקיות build
+build/
+dist/
+*.egg-info/
+
+# קבצי הגדרות מערכת (Mac, Windows)
+.DS_Store
+Thumbs.db
